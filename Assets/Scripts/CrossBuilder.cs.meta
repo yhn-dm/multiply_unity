@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 8faa8bc2c4251fe49b74aabfca868fc6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - cubePrefab: {fileID: 4424019814077802804, guid: 2f696ebb58822a14b8c695f8893357ea, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
