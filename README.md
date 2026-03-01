@@ -3,7 +3,7 @@
 [![Unity](https://img.shields.io/badge/Unity-6000.3-000000?logo=unity)](https://unity.com)
 [![C#](https://img.shields.io/badge/C%23-239120?logo=c-sharp&logoColor=white)](https://docs.microsoft.com/en-us/dotnet/csharp/)
 
-A small **procedural 3D cross builder** in Unity. Press **S** and watch a diagonal cross (X shape) grow from the center; the tips get random colors, then burst outward in an explosion. Simple, satisfying, and easy to tweak.
+A small **procedural 3D cross builder** in Unity. Press **S** and watch a diagonal cross (X shape) grow from the center; the tips get random colors, then burst outward in an explosion. 
 
 ---
 
